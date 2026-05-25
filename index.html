@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TS ACADEMY</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <div class="background"></div>
+  <div class="background2"></div>
+
+  <div class="container">
+
+    <div class="top-bar">
+
+      <div class="logo-area">
+
+        <div class="logo">
+
+          <div class="logo-glow"></div>
+
+          <span>TS</span>
+
+        </div>
+
+        <div>
+
+          <h1>TS ACADEMY</h1>
+          <p>by edualpha</p>
+
+        </div>
+
+      </div>
+
+      <div class="online-box">
+
+        <div class="online-dot"></div>
+        MERCADO ONLINE
+
+      </div>
+
+    </div>
+
+    <div class="main-card">
+
+      <div class="market-buttons">
+
+        <button class="market-btn active" data-market="OTC">
+          OTC
+        </button>
+
+        <button class="market-btn" data-market="OPEN">
+          MERCADO ABERTO
+        </button>
+
+      </div>
+
+      <div class="live-status">
+
+        <div class="live-dot"></div>
+        IA ANALISANDO O FLUXO INSTITUCIONAL
+
+      </div>
+
+      <div class="select-area">
+
+        <label>SELECIONE O PAR</label>
+
+        <select id="pairSelect">
+
+        </select>
+
+      </div>
+
+      <div class="pair-box">
+
+        <h2 id="pairName">EUR/USD OTC</h2>
+
+        <span>SINAL AUTOMÁTICO COM IA QUÂNTICA</span>
+
+      </div>
+
+      <div class="timer-area">
+
+        <svg class="progress-ring" width="260" height="260">
+
+          <circle class="bg-circle" cx="130" cy="130" r="110"></circle>
+
+          <circle
+            class="progress-circle"
+            id="progressCircle"
+            cx="130"
+            cy="130"
+            r="110">
+          </circle>
+
+        </svg>
+
+        <div class="timer-content">
+
+          <h2 id="timer">20</h2>
+          <p>ANALISANDO...</p>
+
+        </div>
+
+      </div>
+
+      <div class="analysis-box">
+
+        <div class="analysis-item">
+
+          <div class="analysis-header">
+
+            <span>Fluxo Institucional</span>
+            <span>92%</span>
+
+          </div>
+
+          <div class="bar">
+            <div class="fill fill1"></div>
+          </div>
+
+        </div>
+
+        <div class="analysis-item">
+
+          <div class="analysis-header">
+
+            <span>Volume do Mercado</span>
+            <span>95%</span>
+
+          </div>
+
+          <div class="bar">
+            <div class="fill fill2"></div>
+          </div>
+
+        </div>
+
+        <div class="analysis-item">
+
+          <div class="analysis-header">
+
+            <span>Força da Tendência</span>
+            <span>89%</span>
+
+          </div>
+
+          <div class="bar">
+            <div class="fill fill3"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="signal-box hidden" id="signalBox">
+
+        <div class="signal-icon" id="signalIcon">
+          ↑
+        </div>
+
+        <h2 id="signalText">
+          COMPRA
+        </h2>
+
+        <p id="signalPair">
+          EUR/USD OTC
+        </p>
+
+        <span id="signalTime">
+          Entrada próxima vela
+        </span>
+
+      </div>
+
+      <button class="generate-btn" id="generateBtn">
+        GERAR SINAL
+      </button>
+
+    </div>
+
+    <div class="bottom-grid">
+
+      <div class="info-card">
+
+        <h3>Precisão IA</h3>
+        <span id="accuracy">92%</span>
+
+      </div>
+
+      <div class="info-card">
+
+        <h3>Tempo da Vela</h3>
+        <span>1 MIN</span>
+
+      </div>
+
+      <div class="info-card">
+
+        <h3>Horário Brasil</h3>
+        <span id="brasilTime">00:00:00</span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
